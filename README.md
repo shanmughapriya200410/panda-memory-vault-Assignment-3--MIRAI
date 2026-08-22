@@ -6,7 +6,7 @@ This upgrades the Assignment 2 chatbot to remember conversation history across r
 
 ## 🎥 Screen Recording
 
-▶️ [Watch the demo here]()https://drive.google.com/file/d/1Tfdo3Acs182eXXyCRrjysJTsfJhzDgk_/view?usp=sharing
+▶️https://drive.google.com/file/d/1Tfdo3Acs182eXXyCRrjysJTsfJhzDgk_/view?usp=sharing
 
 The recording shows a continuous 3-message conversation where the AI correctly recalls earlier messages, plus a sidebar personality change that does **not** clear the chat history.
 
